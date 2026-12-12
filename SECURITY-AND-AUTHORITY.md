@@ -83,7 +83,9 @@ Obtain explicit approval before:
 
 - sending email, messages, posts, reviewer replies, or any other external
   communication;
-- changing a calendar;
+- changing a calendar. An explicit "ok" on a confirmation card that names the
+  event (title, date, time and calendar) is explicit approval for that one
+  event; it does not approve other events or later changes to it;
 - deploying or changing an external system;
 - making a paid API call outside the standing Jev authorization in
   `MEMORY-CONTRACT.md`;

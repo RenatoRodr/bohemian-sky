@@ -17,7 +17,7 @@ updated: 2026-07-19
 
 | Project | Archetype | Status | Next action | Owner | Waiting on | Claims | Path | Updated |
 |---|---|---|---|---|---|---|---|---|
-| Document review batch | review-consolidate | active | Ingest independent review | claude | – | Revision 04 replies; external stakeholder thread | projects/example-review/ | 2026-07-18 |
+| Document review batch | review-consolidate | active | Ingest independent review | claude | – | Revision 04 replies; external stakeholder thread | /Users/<you>/PARA/1 Projectos/S2 round 3 | 2026-07-18 |
 
 ## Paused
 
@@ -43,6 +43,11 @@ Column meanings worth pinning: **Waiting on** is the external blocker (a person,
 3. Overlap check at intake: before a new project is scaffolded, its proposed claims are read against every Active and Paused row. A hit is not a veto — it is a forced conversation ("this overlaps an existing review project's claim on an external thread; same project, dependent project, or genuinely separate?") recorded as a decision in whichever project wins the claim.
 4. No secrets, no content. The portfolio points and summarises; it never contains draft text, reviewer names beyond what a shared file can hold, or anything from the security ban list.
 5. Done rows keep outcome and lessons pointers for 90 days, then move to the bottom of the file under a collapsed history heading. Nothing is deleted.
+6. **The Path column holds a full absolute path.** Not a relative path, not an
+   abbreviation, never an ellipsis. Rule 2 says the row is a cache and
+   PROJECT.md wins on any mismatch; a review cannot apply that rule to a path
+   it cannot follow. Absolute paths are long and contain the account name;
+   that is the accepted cost of a register whose rows can be checked.
 
 ## The chief-of-staff read
 
